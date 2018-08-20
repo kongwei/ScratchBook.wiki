@@ -18,7 +18,7 @@
 2. 画笔
 
 ## 第三部分 Scratch中的程序设计模式
-1. 模式：宏录制
+1. [模式：宏录制](https://github.com/kongwei/ScratchBook/wiki/%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AE%8F%E5%BD%95%E5%88%B6)
 2. 模式：流程控制
 3. 模式：消息总线
 4. 模式：对象封装
